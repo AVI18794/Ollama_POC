@@ -79,7 +79,7 @@ starlette==0.45.3
 streamlit==1.42.0
 tenacity==9.0.0
 toml==0.10.2
-tornado==6.4.2
+tornado==6.5.1
 traits==7.0.2
 typing_extensions==4.12.2
 tzdata==2025.1
